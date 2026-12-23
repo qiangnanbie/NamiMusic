@@ -1,0 +1,215 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		D480CC89BA6AE85181B90001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D480CC89BA6AE85181B90004 /* Assets.xcassets */; };
+		D480CC89BA6AE85181B90002 /* Demo in Resources */ = {isa = PBXBuildFile; fileRef = D480CC89BA6AE85181B90005 /* Demo */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		D480CC89BA6AE85181B90003 /* NamiMusic.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NamiMusic.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D480CC89BA6AE85181B90004 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D480CC89BA6AE85181B90005 /* Demo */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Demo; sourceTree = "<group>"; };
+		D480CC89BA6AE85181B90006 /* App.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = App.xcconfig; sourceTree = "<group>"; };
+		D480CC89BA6AE85181B90007 /* iOS.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = iOS.plist; sourceTree = "<group>"; };
+		D480CC89BA6AE85181B90008 /* macOS.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = macOS.plist; sourceTree = "<group>"; };
+		D480CC89BA6AE85181B90009 /* macOS.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = macOS.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		D480CC89BA6AE85181B9000A /* Sources */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Sources;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D480CC89BA6AE85181B9000B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D480CC89BA6AE85181B9000C = {
+			isa = PBXGroup;
+			children = (
+				D480CC89BA6AE85181B9000A /* Sources */,
+				D480CC89BA6AE85181B90004 /* Assets.xcassets */,
+				D480CC89BA6AE85181B90005 /* Demo */,
+				D480CC89BA6AE85181B9000E /* Config */,
+				D480CC89BA6AE85181B9000D /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D480CC89BA6AE85181B9000D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D480CC89BA6AE85181B90003 /* NamiMusic.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D480CC89BA6AE85181B9000E /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				D480CC89BA6AE85181B90006 /* App.xcconfig */,
+				D480CC89BA6AE85181B90007 /* iOS.plist */,
+				D480CC89BA6AE85181B90008 /* macOS.plist */,
+				D480CC89BA6AE85181B90009 /* macOS.entitlements */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D480CC89BA6AE85181B9000F /* NamiMusic */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D480CC89BA6AE85181B90018 /* Build configuration list for PBXNativeTarget "NamiMusic" */;
+			buildPhases = (
+				D480CC89BA6AE85181B90012 /* Sources */,
+				D480CC89BA6AE85181B9000B /* Frameworks */,
+				D480CC89BA6AE85181B90011 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			fileSystemSynchronizedGroups = (
+				D480CC89BA6AE85181B9000A /* Sources */,
+			);
+			name = NamiMusic;
+			productName = NamiMusic;
+			productReference = D480CC89BA6AE85181B90003 /* NamiMusic.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D480CC89BA6AE85181B90010 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					D480CC89BA6AE85181B9000F = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = D480CC89BA6AE85181B90017 /* Build configuration list for PBXProject "NamiMusic" */;
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				"zh-Hans",
+				en,
+				Base,
+			);
+			mainGroup = D480CC89BA6AE85181B9000C;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D480CC89BA6AE85181B9000D /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D480CC89BA6AE85181B9000F /* NamiMusic */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D480CC89BA6AE85181B90011 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D480CC89BA6AE85181B90001 /* Assets.xcassets in Resources */,
+				D480CC89BA6AE85181B90002 /* Demo in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D480CC89BA6AE85181B90012 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		D480CC89BA6AE85181B90013 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D480CC89BA6AE85181B90014 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				ONLY_ACTIVE_ARCH = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		D480CC89BA6AE85181B90015 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D480CC89BA6AE85181B90006 /* App.xcconfig */;
+			buildSettings = {};
+			name = Debug;
+		};
+		D480CC89BA6AE85181B90016 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D480CC89BA6AE85181B90006 /* App.xcconfig */;
+			buildSettings = {};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D480CC89BA6AE85181B90017 /* Build configuration list for PBXProject "NamiMusic" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D480CC89BA6AE85181B90013 /* Debug */,
+				D480CC89BA6AE85181B90014 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D480CC89BA6AE85181B90018 /* Build configuration list for PBXNativeTarget "NamiMusic" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D480CC89BA6AE85181B90015 /* Debug */,
+				D480CC89BA6AE85181B90016 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D480CC89BA6AE85181B90010 /* Project object */;
+}

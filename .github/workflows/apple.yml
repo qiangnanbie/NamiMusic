@@ -1,0 +1,25 @@
+name: Apple builds
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: macos-15
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        target: [mac, ios]
+    steps:
+      - uses: actions/checkout@v4
+      - run: xcodebuild -version
+      - run: bash build.sh ${{ matrix.target }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: NamiMusic-${{ matrix.target }}
+          path: dist/NamiMusic-*
+          if-no-files-found: error
